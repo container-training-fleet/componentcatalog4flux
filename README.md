@@ -1,7 +1,10 @@
 # componentcatalog4flux
 A catalog of components ready to deploy with Flux.  
 
-Just copy/paste a sub-directory from this repository `/flux/` directory to your flux GitOps configuration directory et commit it.
+In your Flux GitOps configuration,
+
+- add a `GitRepository` resource targetting the current repository
+- and then, add a `kustomization` resource for each and every component you want to add from one of these repository `/k8s/flux/*` subfolders.
 
 Tested on both :
 
